@@ -18,6 +18,6 @@
 
 ---
 
-#### 📌 Featured Project
+#### Featured Project
 
 - **[Saverly](https://github.com/catalinamenendez/Saverly)** — Personal finance web application for tracking income, expenses, savings goals, and investments, featuring role-based access control and an admin CMS for financial literacy content.

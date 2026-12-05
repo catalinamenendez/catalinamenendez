@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi, I'm Catalina 👋
 
-<!--
-**catalinamenendez/catalinamenendez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Full Stack Web Developer** based in Spain, focused on building clean, user-centered web applications and reliable backend systems.
 
-Here are some ideas to get you started:
+- Higher Technician in Web Application Development (**DAW**)
+- Previous experience in **Salesforce** development/administration (Capgemini) & IT Systems Support
+- Currently expanding my stack into **TypeScript, React, and Node.js**
+- Languages: **Spanish** (Native), **English** (C1 Certified), **Italian** (A2–B1)
+- Open to **remote** and hybrid opportunities across Spain and Europe
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+####  Tech Stack
+
+**Frontend:** JavaScript (ES6+), HTML5, CSS3, Bootstrap, Chart.js *(currently learning TypeScript & React)*  
+**Backend & Databases:** PHP, Java, MySQL / PL-SQL *(currently learning Node.js & Express)*  
+**Tools & Platforms:** Git, GitHub, Salesforce, WordPress, Jira, Scrum / Kanban  
+
+---
+
+#### 📌 Featured Project
+
+- **[Saverly](https://github.com/catalinamenendez/Saverly)** — Personal finance web application for tracking income, expenses, savings goals, and investments, featuring role-based access control and an admin CMS for financial literacy content.
